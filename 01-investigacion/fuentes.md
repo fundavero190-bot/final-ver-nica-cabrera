@@ -93,6 +93,8 @@ Una guía nacional sobre cuidados en entornos digitales sugiere, además, evitar
 
 Un criterio de distinción útil es que el acoso entre pares suele ser sistemático y repetido en el tiempo, con una relación de fuerzas asimétrica. Una burla aislada pide diálogo y reparación, y un patrón sostenido exige activar el protocolo completo.
 
+<img width="2700" height="900" alt="muestra_curso" src="https://github.com/user-attachments/assets/3aabccaa-b8a7-4913-b25b-26d64eac4b05" />
+
 ## Búsqueda 3
 - **Pregunta que hice:**graficar la muestra en el cursoRespuestaEstudiantesPorcentaje
 Sí, varias veces
@@ -147,5 +149,4 @@ A un docente
 3 10 %
 
 
-<img width="2700" height="900" alt="muestra_curso" src="https://github.com/user-attachments/assets/3aabccaa-b8a7-4913-b25b-26d64eac4b05" />
 
